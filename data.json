@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "npwp": "68.107.636.7-271.369",
+    "status_npwp": "Aktif",
+    "nama_usaha": "NIMS",
+    "nik": "3201234567890001",
+    "alamat": "Jl Yossudarso",
+    "jenis_usaha": "Perdagangan",
+    "nib": "9126389540338",
+    "tanggal_terdaftar": "2026-04-22T05:37:25.779Z",
+    "kantor_pelayanan": "KPP Pratama Jakarta Selatan"
+  },
+  {
+    "id": 2,
+    "npwp": "12.087.668.4-176.588",
+    "status_npwp": "Aktif",
+    "nama_usaha": "pensilku",
+    "nik": "3201234567890001",
+    "alamat": "jalan pendidikan",
+    "jenis_usaha": "Pendidikan",
+    "nib": "9115483865408",
+    "tanggal_terdaftar": "2026-04-22T05:38:46.536Z",
+    "kantor_pelayanan": "KPP Pratama Jakarta Selatan"
+  },
+  {
+    "id": 3,
+    "npwp": "98.715.341.0-973.851",
+    "status_npwp": "Aktif",
+    "nama_usaha": "helmpalu murah",
+    "nik": "3201234567890001",
+    "alamat": "jalan samratulangi",
+    "jenis_usaha": "Perdagangan",
+    "nib": "9142573980057",
+    "tanggal_terdaftar": "2026-04-23T02:31:04.576Z",
+    "kantor_pelayanan": "KPP Pratama Jakarta Selatan"
+  },
+  {
+    "id": 4,
+    "npwp": "85.479.259.7-502.583",
+    "status_npwp": "Aktif",
+    "nama_usaha": "mie gacoan",
+    "nik": "3201234567890001",
+    "alamat": "jl sigma",
+    "jenis_usaha": "Perdagangan",
+    "nib": "9113528595134",
+    "tanggal_terdaftar": "2026-04-23T02:34:06.267Z",
+    "kantor_pelayanan": "KPP Pratama Jakarta Selatan"
+  }
+]
